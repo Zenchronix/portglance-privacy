@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortGlance Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for PortGlance, a local macOS menu bar monitor.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f7fb;
+      --text: #111827;
+      --muted: #5f6673;
+      --card: rgba(255, 255, 255, 0.82);
+      --line: rgba(17, 24, 39, 0.11);
+      --blue: #0a84ff;
+      --green: #34c759;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0f14;
+        --text: #f4f6fb;
+        --muted: #a2aab8;
+        --card: rgba(29, 33, 41, 0.78);
+        --line: rgba(255, 255, 255, 0.12);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, rgba(10, 132, 255, 0.14), transparent 32rem),
+        radial-gradient(circle at bottom right, rgba(52, 199, 89, 0.12), transparent 34rem),
+        var(--bg);
+    }
+
+    main {
+      width: min(920px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 72px 0;
+    }
+
+    .hero {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--blue);
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(40px, 7vw, 76px);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .summary {
+      max-width: 720px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.55;
+    }
+
+    .card {
+      margin-top: 22px;
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.08);
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 650;
+      background: rgba(255, 255, 255, 0.35);
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--green);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 24px;
+      line-height: 1.2;
+      letter-spacing: 0;
+    }
+
+    p, li {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.68;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .divider {
+      height: 1px;
+      margin: 32px 0;
+      background: var(--line);
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Privacy Policy</p>
+      <h1>PortGlance</h1>
+      <p class="summary">
+        PortGlance is designed as a privacy-first, local macOS menu bar utility. It inspects system status and localhost availability on your Mac and does not upload your inspection data to a developer server.
+      </p>
+      <div class="badge-row" aria-label="Privacy summary">
+        <span class="badge"><span class="dot"></span>No account required</span>
+        <span class="badge"><span class="dot"></span>No ads or tracking</span>
+        <span class="badge"><span class="dot"></span>Processed on-device</span>
+      </div>
+    </section>
+
+    <section class="card" lang="en">
+      <h2>English</h2>
+      <p><strong>Effective Date:</strong> June 20, 2026</p>
+      <p>PortGlance is a local system status and localhost URL inspection utility. The app performs inspection on your Mac by default. It does not require an account, does not show ads, does not include third-party analytics SDKs, and does not upload CPU, memory, network, local URL, or browser tab information to a developer server.</p>
+      <p>The app reads local system status, network speed, and thermal state, and uses short-timeout network requests to check whether common localhost URLs are reachable. This powers the menu bar panel and suggestions. This version does not read Docker information or project paths, and it does not stop or control processes.</p>
+      <p>Resource ranking reads visible apps and related child processes on this Mac, including app names, process identifiers, CPU time, memory usage, and estimated heat contribution. This helps you understand which apps may be contributing to load. This information is calculated and displayed on-device only. It is not uploaded, sold, or shared with a developer server or third parties.</p>
+      <p>If you enable “Read Safari / Chrome Tabs” in Settings, the app can read browser tab URLs after macOS grants Automation permission. This is used only to check whether localhost, 127.0.0.1, or local-network pages are still open in the browser. Browser linking is optional; turning it off or denying permission does not affect localhost URL checks.</p>
+      <p>The app uses UserDefaults on this Mac to store preferences, language selection, display options, and trust or ignore rules that you create manually. Opening addresses, copying URLs, trusting services, and ignoring services are all actions initiated by the user.</p>
+      <p>You can revoke Safari or Chrome Automation permission in System Settings at any time, and you can turn off browser linking in PortGlance Settings. If you have questions about this policy, contact the developer through the support channel listed in App Store Connect.</p>
+
+      <div class="divider"></div>
+
+      <h2 lang="zh-Hans">简体中文</h2>
+      <p lang="zh-Hans"><strong>生效日期：</strong>2026 年 6 月 20 日</p>
+      <p lang="zh-Hans">PortGlance 是一款本机运行状态和 localhost 地址巡检工具。应用默认在你的 Mac 本机完成检测，不要求账号登录，不展示广告，不接入第三方分析 SDK，也不会将 CPU、内存、网络、本地地址或浏览器标签信息上传到开发者服务器。</p>
+      <p lang="zh-Hans">应用会读取本机系统状态、网络速率、热状态，并通过短超时网络请求检查常见 localhost 地址是否可访问，用于在菜单栏面板中展示运行现状和建议。当前版本不会读取 Docker 信息、项目路径，也不会停止或控制任何进程。</p>
+      <p lang="zh-Hans">资源占用排行会在本机读取可见 App 及其相关子进程的名称、进程标识符、CPU 时间、内存占用和估算热量贡献，用于帮助你判断哪些应用可能带来负载。上述信息只在本机计算和展示，不会被上传、出售或共享给开发者服务器或第三方。</p>
+      <p lang="zh-Hans">如果你在设置中开启“读取 Safari / Chrome 标签”，应用会在系统授权后读取浏览器标签 URL，用于判断 localhost、127.0.0.1 或局域网本地服务是否仍在浏览器中打开。浏览器联动是可选功能；关闭或拒绝授权不会影响本地端口检测。</p>
+      <p lang="zh-Hans">应用会使用 UserDefaults 在本机保存偏好设置、语言设置、显示选项，以及你手动创建的信任规则和忽略规则。打开地址、复制网址、信任服务和忽略服务等操作均由用户主动触发。</p>
+      <p lang="zh-Hans">你可以通过系统设置随时撤销 Safari 或 Chrome 自动化权限，也可以在 PortGlance 设置中关闭浏览器联动。若你对本政策有疑问，可以通过 App Store Connect 中列出的支持渠道联系开发者。</p>
+    </section>
+
+    <footer>
+      © 2026 BOTao Kang. This page is static and does not use analytics, cookies, or third-party scripts.
+    </footer>
+  </main>
+</body>
+</html>
